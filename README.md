@@ -10,7 +10,7 @@
 
 # Starfield Screensaver
 
-A 90s flight through space, on **Windows, macOS, and Linux**. Stars stream out from the center of the screen, leaving short streaks that fade like a CRT's afterglow, and about one in fourteen glows orange. See it live at [maxhayim.github.io/screensaver-starfield](https://maxhayim.github.io/screensaver-starfield/) or on [maxhayim.com](https://maxhayim.com).
+A 90s flight through space, on **Windows, macOS, and Linux**. Stars stream out from the center of the screen, leaving short streaks that fade like a CRT's afterglow, and about one in fourteen glows orange. See it live on [maxhayim.com](https://maxhayim.com).
 
 This repository contains:
 - **core/** — the flight and a small software renderer in plain C, shared by all three systems
